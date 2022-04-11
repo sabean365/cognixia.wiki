@@ -7,6 +7,6 @@ To create a fork on a public repository.
 
 Once you have changed the code and left a comment, then submit a pull request.
 * To submit a pull request, simply select the pull request tab and select New pull request.
-* Leave a comment related to your code.
+* Leave a comment related to your code and the issue it fixes.
 * Save the comment and your pull request will show if there are merge issues. 
 * If it is not your code, allow the owner to merge.
