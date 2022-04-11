@@ -10,7 +10,7 @@ To Create a Private Repository:
 8. Open Git Bash
 9. Type git clone and then paste your copied SSH url
 10. Enter a passphrase for your key
-11. Type cd <<repository-name>>.
+11. Type cd <repository-name>.
 12. Type git status to see that the clone was successful
 13. Edit the README.md file
 14. When you are finished editing, type git add . into the command window
