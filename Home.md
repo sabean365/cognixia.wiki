@@ -4,4 +4,4 @@ _Here I will post pages with directions on how to perform certain functions usin
 
 _**What is GitHub for?**_
 
-**# SOURCE CODE MANAGEMENT**
+**SOURCE CODE MANAGEMENT**
