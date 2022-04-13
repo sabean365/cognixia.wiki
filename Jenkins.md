@@ -1,5 +1,6 @@
-Jenkins is a service that you can use to build and deploy code.
-To get there, you copy and paste http://localhost:8080 into the browser window and login.
+Jenkins is a service that you can use for CI (continuous integration) and CD (continuous deployment) of projects.
+To get there, one has to download and install Jenkins--making sure that your path to your JKD 11 and your path to GIT are configured. 
+If you are using a local host, copy and paste http://localhost:8080 into the browser window and login.
 From there, you can configure, build, delete, track, and monitor project builds.
 
 To create a project:
