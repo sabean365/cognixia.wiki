@@ -34,6 +34,12 @@ Security in Jenkins
 	     Create a role with all the privileges a employee (like dev) needs
 	     Assign a user to that role 
 
+Pipelines can be created in Jenkins using the add new pipeline
+	In that configuration, one can copy some script in the pipeline tab and build 
+	From there, you can see the following stages:
+		Build
+		Test 
+		Deploy 
 
 
 
