@@ -17,8 +17,8 @@ You can configure many things about the project, including who can work in Jenki
 One learns about master slave architecture using Jenkins as a master project would trigger the slave project.
 
 ### Security in Jenkins
--> Authorization - what level of access do you have
--> Authentication - verify credentials
+* -> Authorization - what level of access do you have
+* -> Authentication - verify credentials
 		
 ### Go into Configure Global Security
 * -> Matrix-based security
