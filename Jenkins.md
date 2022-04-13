@@ -4,13 +4,13 @@ Jenkins is a service that you can use for CI (continuous integration) and CD (co
 **From there, you can configure, build, delete, track, and monitor project builds.
 
 ### To create a project:
-Create a job -> * task or set of tasks
-* 		Click on new item
-* 		most common is a freestyle project
-* 		pipeline - orchestrates activities - build -> notify ->
-* 		multi-configuration project - tests software in different environments
-* 		Folder - creates a container that stores nested items
-* 		Multibranch Pipeline - Creates a set of pipeline projects
+Create a job -> Task or set of tasks
+* *Click on new item
+* *Most common is a freestyle project
+* *Pipeline - orchestrates activities - build -> notify ->
+* *Multi-configuration project - tests software in different environments
+* *Folder - creates a container that stores nested items
+* *Multibranch Pipeline - Creates a set of pipeline projects
 
 You can configure many things about the project, including who can work in Jenkins, manage build triggers, manage build environment, set labels that only build if the label is added to the configuration, connect to your GIT repository in GitHub, type code into a build prompt, and continuously alert stakeholders regarding the builds.
 
