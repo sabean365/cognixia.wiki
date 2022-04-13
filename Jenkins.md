@@ -13,6 +13,8 @@ Create a job -> task or set of tasks
 
 You can configure many things about the project, including who can work in Jenkins, manage build triggers, manage build environment, set labels that only build if the label is added to the configuration, connect to your GIT repository in GitHub, type code into a build prompt, and continuously alert stakeholders regarding the builds.
 
+One learns about master slave architecture using Jenkins as a master project would trigger the slave project.
+
 Security in Jenkins
 	Authorization - what level of access do you have
 	Authentication - verify credentials
